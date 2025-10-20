@@ -1,0 +1,350 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    
+  
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #ffffff;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+/* Logo Container */
+.logo-container {
+    flex: 1;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar ul li {
+    padding: 5px 0;
+}
+
+.navbar ul li a {
+    font-weight: 500;
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #d9534f;
+}
+
+/* Header Buttons */
+.header-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Button Styling */
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.button i.fa-user {
+    color: white;
+}
+
+.button:hover {
+    background-color: white;
+    color: #d9534f;
+    border: 1px solid #d9534f;
+}
+
+.button:hover i.fa-user {
+    color: #d9534f;
+}
+
+/* Remove underline from the anchor tag */
+a.ord {
+    text-decoration: none;
+}
+
+
+ /* Form styling */
+ 
+
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 50px;
+    width: 90%;
+    height: 90%;
+    margin-top: 150px;
+    margin-left: 50px;
+}
+
+
+.button-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 0);
+    border-radius: 15px;
+    border: 2px solid black;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    text-align: end;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s;
+    padding: 25px;
+}
+
+.button-section:hover {
+    transform: scale(1.05);
+}
+
+/* Search bar styling */
+
+.container {
+    border: #000;
+    margin-top: 30px;
+}
+
+.search{
+    width: 75%;
+    margin: auto;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.search button{
+    padding: 0;
+    border: none;
+    outline:none;
+    font-size: 25px;
+    margin: auto;
+    margin-right: 0;
+    color: rgb(139, 139, 139);
+    background: white;
+
+}
+
+
+.search input{
+    width: 65rem;
+    padding: 0;
+    border: none;
+    outline:none;
+}
+
+.search button:hover {
+    color: #000;
+}
+
+
+
+/*Employee Handle*/
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    padding-top: 60px;
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+}
+
+/* Close Button */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.add-employee-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-employee-btn:hover {
+    background-color: #d9534f;
+}
+
+/*Add item form*/
+
+
+ /* Form styling */
+ 
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+th {
+    background-color: #f4f4f4;
+}
+
+
+
+
+/*Car Parking*/
+h1 {
+    margin-top: 20px;
+    color: #333;
+  }
+  
+  p {
+    font-size: 18px;
+    color: #555;
+  }
+  
+  /* Parking Lot Grid */
+  .parking-lot {
+    display: grid;
+    grid-template-columns: repeat(5, 100px); /* 5 columns */
+    grid-gap: 10px; /* space between the slots */
+    justify-content: center;
+    margin-top: 50px;
+  }
+  
+  /* Parking Slot Styles */
+  .parking-slot {
+    width: 100px;
+    height: 100px;
+    background-color: #28a745;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Booked slot */
+  .parking-slot.booked {
+    background-color: #dc3545;
+    cursor: not-allowed;
+  }
+  
+  /* Hover effect on available slots */
+  .parking-slot:hover {
+    background-color: #218838;
+  }

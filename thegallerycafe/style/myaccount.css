@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Permanent+Marker&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+
+html {
+    scroll-behavior: smooth;
+  }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #ffffff;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+/* Logo Container */
+.logo-container {
+    flex: 1;
+}
+
+.logo-text {
+    font-size: 24px; /* Adjust the size as needed */
+    font-weight: 700;
+    color: black; /* Black color for the text logo */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar ul li {
+    padding: 5px 0;
+}
+
+.navbar ul li a {
+    font-weight: 500;
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #d9534f;
+}
+
+/* Header Buttons */
+.header-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+
+
+/* Profile Heading */
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Profile Table */
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 20px 0;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid #666;
+    text-align: left;
+    font-size: 20px;
+}
+
+tr:first-child {
+    background-color: #333;
+}
+
+/* Button Styles */
+button {
+    background-color: #f8f9fa;
+    color: #1f1f1f;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    margin: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+button:focus {
+    outline: none;
+}
+
+/* Button container */
+button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Table Label Styling */
+label span {
+    font-size: 20px;
+    margin-right: 10px;
+    display: inline-block;
+    width: 150px;
+    color: #d3d3d3;
+}
+
+/* Input field styling */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    border: 1px solid #666;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+
+/* Popup styling */
+#popupContainer {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#popup {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+#popup input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#popup button {
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+  /*Footer*/
+
+  .footer {
+    background-color: #1a1a1a;
+    color: #c4c4c4;
+    padding: 20px 0;
+}
+
+.fcontainer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.fcolumn {
+    flex: 1;
+}
+
+.fcolumn h3 {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.fcolumn ul {
+list-style: none;
+padding: 0;
+}
+
+.fcolumn ul li {
+margin-bottom: 8px;
+}
+
+.fcolumn ul li a {
+color: #c4c4c4;
+text-decoration: none;
+font-size: 14px;
+transition: color 0.3s ease;
+}
+
+.fcolumn ul li a:hover {
+color: #ffffff;
+}
+
+.fcolumn p {
+font-size: 14px;
+margin: 0;
+}
+
+.socialicons a {
+display: inline-block;
+margin-right: 10px;
+transition: transform 0.3s ease;
+}
+
+.socialicons a:hover {
+transform: scale(1.1);
+}
+
+

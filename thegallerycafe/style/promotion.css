@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Amsterdam&family=Permanent+Marker&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+
+html {
+    scroll-behavior: smooth;
+  }
+
+  
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #ffffff;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+/* Logo Container */
+.logo-container {
+    flex: 1;
+}
+
+.logo-text {
+    font-size: 24px; /* Adjust the size as needed */
+    font-weight: 700;
+    color: black; /* Black color for the text logo */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar ul li {
+    padding: 5px 0;
+}
+
+.navbar ul li a {
+    font-weight: 500;
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #d9534f;
+}
+
+/* Header Buttons */
+.header-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Button Styling */
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Space between icon and text */
+    padding: 10px 20px;
+    background-color:#d9534f;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+.button i.fa-user {
+    color: white; /* Make the user icon white */
+}
+
+.button:hover {
+    background-color: white;
+    color: #d9534f;
+    border: 1px solid #d9534f;
+}
+
+.button:hover i.fa-user {
+    color: #d9534f; /* Change icon color on hover */
+}
+
+/* Remove underline from the anchor tag */
+a.ord {
+    text-decoration: none;
+}
+
+
+.cart{
+    margin-left: 20px;
+}
+
+/* Style for the event section */
+.event-section {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Overlay effect on the image */
+.event-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Transparent dark overlay */
+    z-index: 1;
+}
+
+/* Content inside the event section */
+.event-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-align: center;
+}
+
+.event-content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.event-content p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+
+/*Trendings*/
+
+.trending {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.topic{
+    color: #d9534f;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;margin-top: 50px;
+}
+
+.trendingcard {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 10px;
+    max-width: 300px;
+    transition: transform 0.3s ease;
+}
+
+.trendingcard:hover {
+    transform: translateY(-10px);
+}
+
+.trendingcard img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 15px;
+}
+
+.trendingcard h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.trendingcard p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* General button styling */
+.add-to-cart {
+    background-color: #ff6347; /* Tomato color for the button */
+    color: white; /* White text */
+    border: none; /* Remove border */
+    padding: 10px 20px; /* Add padding */
+    text-align: center; /* Center the text */
+    text-decoration: none; /* Remove underline */
+    display: inline-block; /* Inline block to size the button properly */
+    font-size: 16px; /* Adjust font size */
+    margin: 10px 0; /* Add margin for spacing */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Animation */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Hover effect for the button */
+.add-to-cart:hover {
+    background-color: #ff6347; /* Darker tomato color on hover */
+    transform: translateY(-2px); /* Lift the button slightly */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+}
+
+/* Active state when the button is clicked */
+.add-to-cart:active {
+    background-color: #ff6347; /* Even darker color when clicked */
+    transform: translateY(0); /* Reset the button's position */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Reset shadow */
+}
+
+/*Footer*/
+
+.footer {
+    background-color: #1a1a1a;
+    color: #c4c4c4;
+    padding: 20px 0;
+}
+
+.fcontainer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.fcolumn {
+    flex: 1;
+}
+
+.fcolumn h3 {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.fcolumn ul {
+    list-style: none;
+    padding: 0;
+}
+
+.fcolumn ul li {
+    margin-bottom: 8px;
+}
+
+.fcolumn ul li a {
+    color: #c4c4c4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.fcolumn ul li a:hover {
+    color: #ffffff;
+}
+
+.fcolumn p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.socialicons a {
+    display: inline-block;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.socialicons a:hover {
+    transform: scale(1.1);
+}
+
+
+
+
